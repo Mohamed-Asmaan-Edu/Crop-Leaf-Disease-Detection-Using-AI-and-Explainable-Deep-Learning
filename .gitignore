@@ -1,0 +1,93 @@
+# Python
+ __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch models (keep only the main model)
+
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Logs
+logs/
+*.log
+
+# Outputs and temporary results
+outputs/logs/
+outputs/test_heatmaps/
+outputs/*.png
+outputs/training_*.json
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Test files and analysis scripts
+test_*.py
+*_test.py
+analyze_*.py
+evaluate_v*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (keep structure but not large datasets)
+data/raw/*
+!data/raw/README.txt
+data/train/*
+!data/train/README.txt
+data/val/*
+!data/val/README.txt
+data/test/*
+!data/test/README.txt
+
+# Outputs (keep structure)
+outputs/*.png
+outputs/*.jpg
+outputs/*.json
+outputs/heatmaps/*
+!outputs/heatmaps/README.txt
+outputs/logs/*
+!outputs/logs/README.txt
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.jpg
+.JPG 
